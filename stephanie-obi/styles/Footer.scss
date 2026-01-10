@@ -1,0 +1,136 @@
+/* =========================
+   Footer Root
+========================= */
+footer {
+    background: linear-gradient(180deg,
+            #06080c,
+            #03050a);
+
+    padding: 4rem 1.5rem 2rem;
+    color: var(--color-muted);
+
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+
+    position: relative;
+}
+
+/* =========================
+   Divider
+========================= */
+footer hr {
+    border: none;
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(37, 99, 235, 0.4),
+            transparent);
+}
+
+/* =========================
+   Main Content Block
+========================= */
+footer>div {
+    max-width: 900px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+
+    >div {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+/* =========================
+   CTA Text
+========================= */
+footer p {
+    font-size: clamp(1rem, 2.2vw, 1.25rem);
+    line-height: 1.6;
+    color: var(--color-text);
+    max-width: 680px;
+}
+
+/* =========================
+   Discovery Call Link
+========================= */
+footer a {
+    align-self: flex-start;
+
+    color: var(--color-primary);
+    font-weight: 500;
+    font-size: 0.9rem;
+    text-decoration: none;
+
+    padding: 0.65rem 1.25rem;
+    border-radius: 999px;
+
+    background: rgba(37, 99, 235, 0.08);
+    border: 1px solid rgba(37, 99, 235, 0.35);
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+
+    &:hover {
+        background: rgba(37, 99, 235, 0.18);
+        transform: translateY(-1px);
+        box-shadow:
+            0 10px 30px rgba(0, 0, 0, 0.45),
+            inset 0 0 0 1px rgba(37, 99, 235, 0.35);
+    }
+}
+
+/* =========================
+   Supporting Small Text
+========================= */
+footer small {
+    font-size: 0.75rem;
+    color: var(--color-muted);
+    max-width: 600px;
+    line-height: 1.5;
+}
+
+/* =========================
+   Copyright
+========================= */
+footer>small {
+    margin-top: 1rem;
+    opacity: 0.6;
+}
+
+/* =========================
+   Responsive Layout
+========================= */
+@media (min-width: 768px) {
+    footer {
+        padding: 5rem 3rem 2.5rem;
+    }
+
+    footer>div {
+        gap: 2.25rem;
+
+        >div {
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+    }
+
+    footer p {
+        max-width: 520px;
+    }
+}
+
+@media (min-width: 1024px) {
+    footer {
+        padding: 6rem 6rem 3rem;
+    }
+}
